@@ -90,7 +90,7 @@ from collections import deque
 
 class RecentCounter:
     
-    def __init__(self):
+    def init(self):
         self.requests = deque()
     
     def ping(self, t: int) -> int:
@@ -107,3 +107,4 @@ print(recentCounter.ping(1))
 print(recentCounter.ping(100))   
 print(recentCounter.ping(3001))  
 print(recentCounter.ping(3002))  
+
